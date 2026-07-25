@@ -1,16 +1,5 @@
 # Hi, I'm Yajas 👋
 
-🎓 BTech CSE Student  
-💻 Machine Learning Enthusiast  
-📊 Interested in Data Science & AI  
-🚀 Building real-world ML projects
-
-
-## 🚀 Featured Projects
-
-### 🏠 EstateIQ – Real Estate Price Prediction
-Machine learning system to predict Gurgaon property prices with analytics dashboard and recommendation engine.
-
 
 ## 📊 GitHub Stats
 
