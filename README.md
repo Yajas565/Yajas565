@@ -35,5 +35,5 @@ Currently, I'm focused on understanding how modern inference engines work under 
 
 **Email:** [shivhitayajusuman@gmail.com](mailto:shivhitayajusuman@gmail.com)
 
-X: https://x.com/Yajas_22
+**X:** https://x.com/Yajas_22
 
