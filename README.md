@@ -1,19 +1,36 @@
 # Hi, I'm Yajas 👋
 
+I'm an **LLM Inference Systems Enthusiast** passionate about building fast and scalable AI systems.
 
-## 📊 GitHub Stats
+Currently, I'm focused on understanding how modern inference engines work under the hood by studying and implementing components of systems like **vLLM**, **PyTorch**, and **CUDA**. I enjoy reading research papers, exploring compiler internals, and sharing what I learn.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true)
+### 🚀 Current Interests
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact)
+* LLM Inference Systems
+* vLLM Internals
+* PyTorch 
+* CUDA & GPU Programming
+* Distributed Inference
+* Parallelism (Tensor, Pipeline & Data Parallelism)
+* High-Performance AI Systems
 
+### 📚 Currently Learning
+
+* LLM Serving Systems
+* Distributed Systems for AI
+* Reading LLM Inference Research Papers
+
+### 🌱 Goals
+
+* Contribute to open-source inference frameworks such as **vLLM**
+* Build inference systems from scratch
+* Understand every optimization used in modern LLM serving
+* Share technical deep dives on X and GitHub
+
+---
 
 ## 📫 Connect With Me
 
-LinkedIn: www.linkedin.com/in/yajas-5263ba329 
-Email: shivhitayajusuman@gmail.com
+**LinkedIn:** [www.linkedin.com/in/yajas-5263ba329](http://www.linkedin.com/in/yajas-5263ba329)
 
-
-![Python](https://img.shields.io/badge/Python-blue)
-![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
-![Data Science](https://img.shields.io/badge/Data%20Science-orange)
+**Email:** [shivhitayajusuman@gmail.com](mailto:shivhitayajusuman@gmail.com)
