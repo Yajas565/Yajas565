@@ -34,3 +34,5 @@ Currently, I'm focused on understanding how modern inference engines work under 
 **LinkedIn:** [www.linkedin.com/in/yajas-5263ba329](http://www.linkedin.com/in/yajas-5263ba329)
 
 **Email:** [shivhitayajusuman@gmail.com](mailto:shivhitayajusuman@gmail.com)
+
+**X:** [https://x.com/Yajas_22]
