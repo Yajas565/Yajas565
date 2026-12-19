@@ -2,18 +2,8 @@
 
 I'm an **LLM Inference Systems Enthusiast** passionate about building fast and scalable AI systems.
 
-Currently, I'm focused on understanding how modern inference engines work under the hood by studying and implementing components of systems like **vLLM**, **PyTorch**, and **CUDA**. I enjoy reading research papers, exploring compiler internals, and sharing what I learn.
-
-### 🚀 Current Interests
-
-* LLM Inference Systems
-* vLLM Internals
-* PyTorch 
-* CUDA & GPU Programming
-* Distributed Inference
-* Parallelism (Tensor, Pipeline & Data Parallelism)
-* High-Performance AI Systems
-
+### Currently Building
+* mini-Dynamo 
 
 ---
 
