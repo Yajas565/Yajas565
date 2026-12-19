@@ -14,18 +14,6 @@ Currently, I'm focused on understanding how modern inference engines work under 
 * Parallelism (Tensor, Pipeline & Data Parallelism)
 * High-Performance AI Systems
 
-### 📚 Currently Learning
-
-* LLM Serving Systems
-* Distributed Systems for AI
-* Reading LLM Inference Research Papers
-
-### 🌱 Goals
-
-* Contribute to open-source inference frameworks such as **vLLM**
-* Build inference systems from scratch
-* Understand every optimization used in modern LLM serving
-* Share technical deep dives on X and GitHub
 
 ---
 
